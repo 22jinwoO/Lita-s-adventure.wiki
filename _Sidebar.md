@@ -1,6 +1,6 @@
 ### [📑 리타(캐릭터)](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EB%A6%AC%ED%83%80%E2%80%90%EC%BA%90%EB%A6%AD%ED%84%B0))
 
-* [📌 이동](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EB%A6%AC%ED%83%80%E2%80%90%EC%BA%90%EB%A6%AD%ED%84%B0)#%EF%B8%8F-%EC%9D%B4%EB%8F%99)
+* [📌 이동](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EB%A6%AC%ED%83%80%E2%80%90%EC%BA%90%EB%A6%AD%ED%84%B0))
 
 * [📌 기본공격](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EB%A6%AC%ED%83%80-%EA%B3%B5%EA%B2%A9))
 

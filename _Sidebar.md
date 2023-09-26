@@ -5,7 +5,7 @@
 * [📌 기본공격](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EB%A6%AC%ED%83%80-%EA%B3%B5%EA%B2%A9))
 
 
-### [📑 리타의 스킬](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EC%8A%A4%ED%82%AC))
+### [📑 리타의 스킬]
 * [📌 대쉬](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EC%8A%A4%ED%82%AC)#%EF%B8%8F-%EB%8C%80%EC%89%AC)
 * [📌 스킬 1 - 검기 발사](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EC%8A%A4%ED%82%AC-1-%E2%80%90-%EA%B2%80%EA%B8%B0%EB%B0%9C%EC%82%AC))
 * [📌 스킬 2 - 검무](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EC%8A%A4%ED%82%AC-2-%E2%80%90-%EA%B2%80%EB%AC%B4))

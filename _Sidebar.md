@@ -16,16 +16,16 @@
 * [📌 일반 몬스터](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EC%9D%BC%EB%B0%98-%EB%AA%AC%EC%8A%A4%ED%84%B0))
 * [📌 보스 몬스터](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EB%B3%B4%EC%8A%A4-%EB%AA%AC%EC%8A%A4%ED%84%B0))
 
-### [📑 인벤토리 및 상점](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EC%9D%B8%EB%B2%A4%ED%86%A0%EB%A6%AC-%EB%B0%8F-%EC%83%81%EC%A0%90))
-* [📌 아이템](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EC%9D%B8%EB%B2%A4%ED%86%A0%EB%A6%AC-%EB%B0%8F-%EC%83%81%EC%A0%90)#%EF%B8%8F-%EC%95%84%EC%9D%B4%ED%85%9C)
-* [📌 슬롯](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EC%9D%B8%EB%B2%A4%ED%86%A0%EB%A6%AC-%EB%B0%8F-%EC%83%81%EC%A0%90)#%EF%B8%8F-%EC%8A%AC%EB%A1%AF)
-* [📌 인벤토리](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EC%9D%B8%EB%B2%A4%ED%86%A0%EB%A6%AC-%EB%B0%8F-%EC%83%81%EC%A0%90)#%EF%B8%8F-%EC%9D%B8%EB%B2%A4%ED%86%A0%EB%A6%AC)
-* [📌 상점](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EC%9D%B8%EB%B2%A4%ED%86%A0%EB%A6%AC-%EB%B0%8F-%EC%83%81%EC%A0%90)#%EF%B8%8F-%EC%83%81%EC%A0%90)
+### [📑 인벤토리 및 상점]
+* [📌 아이템 및 슬롯](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EC%95%84%EC%9D%B4%ED%85%9C-%EB%B0%8F-%EC%8A%AC%EB%A1%AF))
+
+* [📌 인벤토리](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EC%9D%B8%EB%B2%A4%ED%86%A0%EB%A6%AC))
+* [📌 상점](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EC%83%81%EC%A0%90))
 
 
-### [📑 마을과 스테이지](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EB%A7%88%EC%9D%84%EA%B3%BC-%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%A7%80))
+### [📑 마을과 스테이지]
 * [📌 마을과 스테이지](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EB%A7%88%EC%9D%84%EA%B3%BC-%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%A7%80))
 
-### [📑 저장 및 불러오기](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EC%A0%80%EC%9E%A5-%EB%B0%8F-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0))
+### [📑 저장 및 불러오기]
 * [📌 저장 및 불러오기](https://github.com/22jinwoO/Lita-s-adventure/wiki/%F0%9F%92%A1-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C(%EC%A0%80%EC%9E%A5-%EB%B0%8F-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0))
 
